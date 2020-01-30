@@ -21,6 +21,19 @@ In this section we detail the metrics used for assessing the group recommendatio
 
 For our experiments we chose the second approach, as we intended to use randomly generated groups instead of clustering-based ones (as some authors do). Particularly, for measuring the quality of the group recommendations in terms of the satisfaction at the group and individual levels, we defined a set of metrics called satisfaction metrics. We also used two well known error metrics, MAE and RMSE, but only to assess the quality of the individual recommendations produced by the SURs. 
 
+Group Satisfaction (GS): It measures the satisfaction of the group with respect to an item (or a list of items) being recommended. The satisfaction is equivalent to the estimated preference (or rating) of the user/group with respect to the item.
+
+* item level: the group satisfaction for an item x_{j} is computed considering n is the number of group members (\mid g\mid) in the group (g) and S_{i}(x_{j}) is the satisfaction of group member u_{i} over item x_{j}.
+* recommendation level: the GS of a recommendation r consisting of k items r=<x,x_{2},...,x_{k}> is computed as the average of the GS of every item in r 
+
+Members Satisfaction Dispersion (MSD): It assesses how uniformly the group members are satisfied by either a single item x_{j} or a recommendation r. The lower the MSD is the more uniformly satisfied the group members will be.
+
+* item level: the MSD for an item x_{j} is computed as the standard deviation of the group members satisfaction
+* recommendation level: the MSD for a recommendation r that consists of k items r=<x_{1},x_{2},...,x_{k}> is computed as the average of the MSD for every item in r
+
+Fairness
+
+
 ## Experimental Setting
 
 The objectives of the experiments reported in this article are the following:
@@ -97,6 +110,8 @@ For the neighborhood selection strategy NearestNUserZone (NNUZ) we conducted the
 ![MSD NNUZ](https://github.com/sschia/magres/blob/master/MSD_NNUZ.jpg)
 
 ![Fairness NNUZ](https://github.com/sschia/magres/blob/master/Fairness_NNUZ.jpg)
+
+The results were validated through statistical analysis. For each neighborhood size (n) and zone radius (zr) we performed the same tests performed to analyze the results presented in Section [subsec:Results-NN]: we tested normality first and then we performed a pairwise Wilcoxon Signed Ranks test to compare each recommendation approach (for example: MAGReS [MCP] versus TRADGRec-RA [Average]) with respect to the GS, MSD and fairness. The statistical analysis confirmed our observations as, for each test, the null hypothesis was rejected at a significance level of 95% (\alpha=0.05).
 
 ### NN vs NNUZ: the impact of using LBSN data in the recommendation process
 
