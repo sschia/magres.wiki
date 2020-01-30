@@ -64,4 +64,7 @@ Aside from the parameters of the SUR that MAGReS, TRADGrec-PA and TRADGRec-RA us
 
 So as to easily identify the parameterizations of the approaches we will use the following ids: MAGReS [One-Step] and MAGReS [MCP] for the variants of MAGReS using the negotiation protocols One-Step and MCP respectively (the rest of the parameters, such as the concession strategy are fixed to the values set in the table, and TRADGRec-PA [Average] and TRADGRec-RA [Average] for the variants of TRADGRec-PA and TRADGRec-RA (respectively) that use the average aggregation technique.
 
+![Parameters](https://github.com/sschia/magres/blob/master/Approaches_ParametersTable.jpg)
+
+
 
