@@ -54,3 +54,14 @@ The SUR used by both the agents in MAGReS (to build their candidate proposals) a
 In both cases we have tested with 5 neighborhood sizes (N): 50, 100, 200, 300 and 500. As for NNUZ we used three different values for the radius parameter (measured in kilometers): 1, 3 and 5. In the following table we detail the parameterizations used with regard to the neighborhood selection strategies and the codename (IDs) we will later used to refer to them.
 
 ![Parametrizations](https://github.com/sschia/magres/blob/master/Neighborhood_Parameterizations.jpg)
+
+### Parametrizations
+
+Aside from the parameters of the SUR that MAGReS, TRADGrec-PA and TRADGRec-RA use the amount of parameters that can be tunned strongly depends on the approach. Table [tab:Parameters-for-each-approach] shows the most relevant parameters of each approach and their possible values.
+
+* In TRADGRec-PA and TRADGRec-RA there is only one parameter that can be modified: the aggregation strategy. In the first case, the aggregation strategy is used to aggregate the individual (group members) preferences (or ratings), either given or predicted, when building the group preference profile (i.e. the group rating of an item is computed as the aggregation of the ratings of the group members over that item). In the second case, as explained at the beginning of Section [subsec:ExpSetting-Single-User-Recommender-(SUR)], the aggregation strategy is used also to aggregate preferences but when merging the recommendations built for each of the group members into a single recommendation (the group recommendation).
+* In MAGReS the amount of configurable parameters is larger as there are several strategies that dictate the behavior of the agent (like the initial proposal strategy) and the protocol (like the agreement and the concession strategies). Since there are many combinations of parameters only those considered relevant for this article were used in the experiments. Parameters for each approach
+
+So as to easily identify the parameterizations of the approaches we will use the following ids: MAGReS [One-Step] and MAGReS [MCP] for the variants of MAGReS using the negotiation protocols One-Step and MCP respectively (the rest of the parameters, such as the concession strategy are fixed to the values set in the table, and TRADGRec-PA [Average] and TRADGRec-RA [Average] for the variants of TRADGRec-PA and TRADGRec-RA (respectively) that use the average aggregation technique.
+
+
