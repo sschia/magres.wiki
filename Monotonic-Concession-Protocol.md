@@ -15,4 +15,4 @@ At the beginning (step 1), each agent makes an initial proposal according to its
 
 If a deal is reached, the proposal that satisfies all the agents is chosen. If various proposals meet this criterion, we pick one of them randomly. However, if no agreement can be reached, one (or more) of the agents must concede. A concession means that an agent looks for an inferior proposal in terms of its own utility, with the hope of reaching an agreement. Which agent should make a concession is determined by the concession decision rule and which proposal (out of all the candidate proposals of the conceding agent) should be proposed is determined by the concession strategy. If none of the agents can concede, the process finishes with no-agreement (the conflict deal is returned).
 
-![MCP](github.com/sschia/magres/mcp.jpg)
+![MCP](https://github.com/sschia/magres/blob/master/mcp.jpg)
