@@ -1,0 +1,5 @@
+# Experimental Evaluation
+
+## Dataset description
+
+To carry out the experiments, we used a dataset corresponding to the [Yelp Dataset Challenge](https://www.yelp.com/dataset_challenge) which contains information about a popular LBSN named [Yelp](http://www.yelp.com). This type of LBSN is based on the users' check-ins. In this type of applications, users are encouraged to share their current locations, such as restaurants or museums. With information about real-time location of the users, a person can discover friends (from their social network) around their location to allow social activities in the physical world, for example, by inviting people to dine or to go shopping. Users can also add comments to places that other users can read as tips. With this type of service, actions such as check-ins, adding a comment, and publication of photos are required to be associated with a location.
