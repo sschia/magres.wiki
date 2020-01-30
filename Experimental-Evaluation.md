@@ -97,6 +97,7 @@ Finally, we analyzed the trade-off between the quality of the predictions made b
 
 Overall, it is possible to say that, specially for small neighborhoods, the usage of information provided by the LBSN in the neighbors selection process has proven to be helpful: not only it can help to select “better” neighbors (which later translates into an improvement of the predictions and recommendations quality) but also to make said process more efficient in terms of how many user-user similarity computations have to be made, all while maintaining (and even improving) the quality of the predictions of the recommender.
 
+![Neighbors per user](https://github.com/sschia/magres/blob/master/NeighborsPerUser_NN%2BNNUZ.jpg)
 
 
 
