@@ -33,6 +33,10 @@ Members Satisfaction Dispersion (MSD): It assesses how uniformly the group membe
 
 Fairness: It is a metric proposed in (Trattner et al., 2018) for evaluating a recommendation of an item (x_{j}) to a group. It is defined as the percentage of group members satisfied by the recommendation. To determine which users are satisfied, the authors set a threshold th to 3.5 stars (out of 5 stars, the equivalent to 0.7 out of 1, and any group member with a satisfaction value above the threshold is considered satisfied. We kept th=0.7 and extended this metric for applying it to a recommendation r of k items. As it can be seen the fairness of a recommendation r of k items is computed as the average of the fairness of the items.
 
+Error Metrics
+
+These metrics were only used for evaluating the quality of the predictions made by the SURs when using different neighborhood selection strategies. We used two error metrics available in the [Mahout framework](http://mahout.apache.org/): MAE (Mean Absolute Error) and RMSE (Root Mean Square Error). For both metrics, we took into account both the score of the metric and the coverage. The latter was measured in terms of how many of the predictions (those the SUR made during the evaluation of the metric) succeeded over the total amount of predictions made (which is the amount of ratings in the testing set of the evaluation). 
+
 ## Experimental Setting
 
 The objectives of the experiments reported in this article are the following:
