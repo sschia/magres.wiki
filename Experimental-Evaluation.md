@@ -31,8 +31,7 @@ Members Satisfaction Dispersion (MSD): It assesses how uniformly the group membe
 * item level: the MSD for an item x_{j} is computed as the standard deviation of the group members satisfaction
 * recommendation level: the MSD for a recommendation r that consists of k items r=<x_{1},x_{2},...,x_{k}> is computed as the average of the MSD for every item in r
 
-Fairness
-
+Fairness: It is a metric proposed in (Trattner et al., 2018) for evaluating a recommendation of an item (x_{j}) to a group. It is defined as the percentage of group members satisfied by the recommendation. To determine which users are satisfied, the authors set a threshold th to 3.5 stars (out of 5 stars, the equivalent to 0.7 out of 1, and any group member with a satisfaction value above the threshold is considered satisfied. We kept th=0.7 and extended this metric for applying it to a recommendation r of k items. As it can be seen the fairness of a recommendation r of k items is computed as the average of the fairness of the items.
 
 ## Experimental Setting
 
