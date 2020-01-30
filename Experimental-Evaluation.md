@@ -89,6 +89,10 @@ With regard to the quality of the recommendations, we observed that the fairness
 
 ![Fairness changes](https://github.com/sschia/magres/blob/master/Fairness_Improvement_NN%2BNNUZ.jpg)
 
+The next factor we analyzed was how changing one neighborhood selection strategy that does not use LBSN information (NN) for another that uses that information (NNUZ) affected que quality of the SURs predictions and recommendations. For this we used the MAE and RMSE evaluators provided by Mahout Framework. The table of ratings (or check-ins), which contains 497029 entries, was split in two parts: 70\% of the ratings (347920 ratings) were used for training, and the remaining 30\% (149109 ratings) for testing. In the following Table we show the results of the tests for all the neighborhood sizes. As it can be seen in that table, even though in most cases the best scores of MAE and RMSE were achieved when using the NN, the coverage was lower than when using NNUZ, and so we can conclude that NNUZ was better in terms of MAE and RMSE. However, when n was set to 300 and 500, NN outperformed NNUZ in terms of MAE and RMSE as not only the scores were higher but also the coverage was higher too. Due to how NNUZ computes the neighborhood of a target user, many users had less neighbors than the amount of neighbors requested (300 and 500), for example: when using NNUZ[n=500, zr=3] only 89 of the 180 users involved in the test had at least 500 neighbors. This caused many predictions to fail and therefore the coverage to be lower.
+
+
+
 
 
 
