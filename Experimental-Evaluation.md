@@ -53,3 +53,4 @@ The SUR used by both the agents in MAGReS (to build their candidate proposals) a
 
 In both cases we have tested with 5 neighborhood sizes (N): 50, 100, 200, 300 and 500. As for NNUZ we used three different values for the radius parameter (measured in kilometers): 1, 3 and 5. In the following table we detail the parameterizations used with regard to the neighborhood selection strategies and the codename (IDs) we will later used to refer to them.
 
+![Parametrizations](https://github.com/sschia/magres/blob/master/Neighborhood_Parameterizations.jpg)
