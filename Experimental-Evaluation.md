@@ -81,6 +81,8 @@ In previous sections we evaluated our approach when two different neighborhood s
 * The quality of the (rating) predictions made by the SURs, which was measured by using the Mean Average Error (MAE) and the Root Mean Square Error (RMSE).
 * The trade-off between the quality of the predictions made by the SUR and the amount of users we needed to use to compute each neighborhood.
 
+![LBSN data impact on the amount of items recommended](https://github.com/sschia/magres/blob/master/EffectiveRecs_NN%2BNNUZ.jpg)
+
 
 
 
