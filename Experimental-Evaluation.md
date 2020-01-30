@@ -66,5 +66,21 @@ So as to easily identify the parameterizations of the approaches we will use the
 
 ![Parameters](https://github.com/sschia/magres/blob/master/Approaches_ParametersTable.jpg)
 
+## Results
+
+### Neighborhood selection strategy: NN
+
+### Neighborhood selection strategy: NNUZ
+
+### NN vs NNUZ: the impact of using LBSN data in the recommendation process
+
+In previous sections we evaluated our approach when two different neighborhood selection strategies were used: one that does not use the information provided by the LBSN (NN) and another that uses that information (NNUZ). Even though our observations confirmed that MAGReS [MCP] was able to outperform the other approaches in terms of GS, MSD and fairness, it is not possible to do an straightforward comparison among the average GS and MSD scores of the same approach (for example, MAGReS [MCP]) when different neighborhood selection strategies are used (which would be required to compare the performance of NN and NNUZ in terms of GS and MSD). This is due to the way in which CF algorithms work, as changing the neighborhood selection strategy (or its parameters) changes the way the SUR (which uses CF to make predictions and recommendations) computes a rating prediction for a pair <user,item>, thus changing the S_i(x_j) used by both GS and MSD. As a result, to be able to evaluate the impact of the usage of the LSBN data in the recommendation process, we decided to focus on the following factors:
+
+* The average number of items recommended to each group.
+* The quality of the recommendations produced by the recommenders, which was measured according to the fairness of the recommendation. It is important to notice that even though the fairness computation “uses” the S_{i}(x_{j}) (i.e., the user u_{i} satisfaction level with respect to an item x_{j}), which depends on the SURs rating predictions and thus is affected by changing the neighborhood selection strategies, it can be used to compare recommendation generated when using different neighborhood selection strategies. This is because, according to the equation of the fairness, the fairness score of a recommendation measures the percentage of group members which were satisfied above a given threshold (independently of how said satisfaction value was computed).
+* The quality of the (rating) predictions made by the SURs, which was measured by using the Mean Average Error (MAE) and the Root Mean Square Error (RMSE).
+* The trade-off between the quality of the predictions made by the SUR and the amount of users we needed to use to compute each neighborhood.
+
+
 
 
